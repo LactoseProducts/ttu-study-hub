@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TTU Topics — Chem & Calc (Explanations + Links)</title>
+  <style>
+    :root{--bg:#0a0a0a;--panel:#121212;--ink:#fff;--ink-dim:#cfcfcf;--accent:#9ad0ff;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Ubuntu,system-ui}
+    header{padding:24px 16px 8px;position:sticky;top:0;background:linear-gradient(180deg,#0a0a0a 75%,rgba(10,10,10,0));backdrop-filter:saturate(120%) blur(6px)}
+    h1{margin:0;font-size:clamp(22px,3vw,34px)}
+    main{padding:16px;display:grid;grid-template-columns:1fr;gap:18px;max-width:1200px;margin:0 auto}
+    @media(min-width:960px){main{grid-template-columns:1fr 1fr}}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.45);padding:16px}
+    .card h2{margin:0 0 10px;font-size:1.2rem;color:#eaeaea}
+    .group{margin-top:10px}
+    .group h3{margin:14px 0 6px;font-size:.95rem;color:var(--ink-dim);letter-spacing:.3px;text-transform:uppercase}
+    ul.tlist{list-style:none;margin:0;padding:0}
+    li.topic{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;background:rgba(255,255,255,.03)}
+    .t-row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+    .t-title{font-weight:700}
+    .t-explain{margin-top:6px;color:var(--ink-dim)}
+    .actions{display:flex;gap:8px;flex-wrap:wrap}
+    a.btn{--b:rgba(255,255,255,.18);display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:10px;border:1px solid var(--b);color:#fff;text-decoration:none;background:rgba(255,255,255,.06)}
+    a.btn:hover{filter:brightness(1.08)}
+  </style>
+</head>
+<body>
+  <header><h1>TTU Topics — Chem & Calc (Explanations + YouTube links)</h1></header>
+  <main>
+
+    <!-- Chemistry -->
+    <section class="card">
+      <h2>Chemistry I</h2>
+
+      <div class="group"><h3>Matter & Measurement</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Pure Substances vs. Mixtures</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+pure+substances+mixtures">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Pure substances have fixed composition and properties; mixtures combine substances physically and can be homogeneous (solutions) or heterogeneous.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Conservation of Mass</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+law+of+conservation+of+mass">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">In a closed system, mass is neither created nor destroyed during chemical reactions; total mass of reactants equals total mass of products.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Law of Definite Composition</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Dave+definite+proportions">🎥 YouTube (Professor Dave)</a></div></div><div class="t-explain">A compound always contains the same elements in the same fixed mass ratio regardless of the sample or source.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Dalton’s Atomic Theory</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+Dalton%27s+atomic+theory">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Matter consists of tiny atoms; atoms of the same element are identical; compounds form when atoms combine in whole-number ratios; reactions rearrange atoms.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Subatomic Particles (p⁺, n⁰, e⁻)</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+protons+neutrons+electrons">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Protons (+) and neutrons (0) reside in the nucleus, while electrons (–) occupy orbitals; atomic number = protons, mass number ≈ p⁺+n⁰.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Atomic Mass & Percent Abundance</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Dave+percent+abundance+isotopes">🎥 YouTube (Professor Dave)</a></div></div><div class="t-explain">Average atomic mass is the weighted mean of isotope masses based on their natural percent abundances.</div></li>
+        </ul>
+      </div>
+
+      <div class="group"><h3>Periodic Table & Nomenclature</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Periodic Trends, Groups & Periods; Metals/Nonmetals/Metalloids</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+periodic+trends">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Elements are arranged by increasing atomic number; groups share valence patterns; trends include atomic radius, ionization energy, and electronegativity.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Ions & Charges</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+ions+and+charges">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Ions form when atoms gain or lose electrons to reach stable valence shells; main-group charges follow group trends.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Nomenclature (Ionic & Covalent)</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Dave+chemical+nomenclature">🎥 YouTube (Professor Dave)</a></div></div><div class="t-explain">Ionic names combine cation + anion (with Roman numerals if needed); covalent names use prefixes (di-, tri-) and -ide endings.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Polyatomic Ions & Acids/Oxyacids</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+polyatomic+ions+acids+oxyacids">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Common polyatomics (e.g., sulfate, nitrate) carry fixed charges; acid names reflect anion endings (ate→ic, ite→ous).</div></li>
+        </ul>
+      </div>
+
+      <div class="group"><h3>Moles & Stoichiometry</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Molar Mass & Unit Conversion (Dimensional Analysis)</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+dimensional+analysis+molar+mass">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Use atomic masses to compute molar mass; convert between grams, moles, and particles using Avogadro’s number.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Stoichiometry, Percent by Mass, Empirical vs Molecular</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+stoichiometry+empirical+molecular">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Balanced equations give molar ratios; empirical formula gives simplest ratio, while molecular gives actual counts.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Combustion Analysis & Balancing Equations</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Dave+combustion+analysis+balancing">🎥 YouTube (Professor Dave)</a></div></div><div class="t-explain">Hydrocarbon combustion yields CO₂ and H₂O; use products to determine original composition; balance by atoms or via algebraic method.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Limiting Reagent, Percent Yield</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+limiting+reagent+percent+yield">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">The limiting reactant runs out first, setting theoretical yield; percent yield = actual/theoretical × 100%.</div></li>
+        </ul>
+      </div>
+
+      <div class="group"><h3>Solutions & Reactions in Water</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Electrolytes, Molarity, Ion Concentration & Dilutions</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+molarity+dilution+electrolyte">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Strong electrolytes dissociate completely; molarity is moles per liter; dilution uses M₁V₁=M₂V₂; track ion counts per formula unit.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Solubility Rules, Precipitation & Net Ionic Equations</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+net+ionic+equations+solubility+rules">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Use solubility rules to predict precipitates; write net ionic equations by removing spectator ions.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Acid–Base Reactions, Titrations, Redox & Oxidation Numbers</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Dave+titration+acid+base+oxidation+numbers">🎥 YouTube (Professor Dave)</a></div></div><div class="t-explain">Acids donate H⁺, bases accept; titrations find unknown concentrations; redox tracks electron transfer via oxidation states.</div></li>
+        </ul>
+      </div>
+
+      <div class="group"><h3>Gases & KMT</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Gas Laws & Ideal Gas Law (PV=nRT), Partial Pressures</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+ideal+gas+law+dalton">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Pressure, volume, temperature, and moles relate through PV=nRT; Dalton’s law sums partial pressures of gas mixtures.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Kinetic Molecular Theory, RMS Speed, Effusion/Diffusion</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Dave+kinetic+molecular+theory+graham%27s+law">🎥 YouTube (Professor Dave)</a></div></div><div class="t-explain">KMT models gases as particles in random motion; RMS speed ∝ √T/M; effusion and diffusion follow Graham’s law.</div></li>
+        </ul>
+      </div>
+
+      <div class="group"><h3>Thermochemistry & Atomic Structure</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Endo/Exothermic, PV Work, Calorimetry, Hess’ Law, ΔH°f</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+Hess%27+law+calorimetry">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Endothermic absorbs heat, exothermic releases; calorimetry measures heat flow; Hess’ law adds reaction enthalpies to get overall ΔH.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">EM Spectrum, de Broglie, Bohr, Quantum #s, Orbitals, Heisenberg</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+quantum+numbers+bohr+de+broglie">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Light has wave–particle duality; electrons occupy quantized energy levels and orbitals described by quantum numbers; exact position and momentum cannot both be known precisely.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Orbitals/Diagrams, Valence e⁻, Electron Config, Periodic Trends</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Dave+electron+configuration+orbital+diagrams">🎥 YouTube (Professor Dave)</a></div></div><div class="t-explain">Aufbau, Pauli, and Hund’s rules build configurations; valence electrons govern reactivity and periodic trends.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Bonding: Types, Polarity, Lewis, Octet Exceptions, VSEPR, Hybrid, MO</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Tyler+DeWitt+VSEPR+hybridization+resonance+formal+charge">🎥 YouTube (Tyler DeWitt)</a></div></div><div class="t-explain">Ionic vs covalent bonding; shapes predicted by VSEPR; hybridization explains orbital mixing; resonance/FC refine structures; MO theory explains bonding/antibonding.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">IMFs, Vapor Pressure, Heating Curves, Phase Changes</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+intermolecular+forces+heating+curve">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Intermolecular forces (dispersion, dipole, H‑bonding) control boiling/melting; heating curves show phase transitions and plateaus.</div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Calculus -->
+    <section class="card">
+      <h2>Calculus I • II • III</h2>
+
+      <div class="group"><h3>Calculus I (Limits, Derivatives, Integrals)</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Limits & Continuity</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=3Blue1Brown+limits+continuity">🎥 YouTube (3Blue1Brown)</a></div></div><div class="t-explain">Limits capture approaching behavior; continuity means no breaks or jumps—function value equals the limit at that point.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Derivatives & Rules (Product/Quotient/Chain)</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Leonard+derivative+rules">🎥 YouTube (Professor Leonard)</a></div></div><div class="t-explain">The derivative measures instantaneous rate of change/slope; rules let us differentiate compositions and products efficiently.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Implicit Differentiation & Related Rates</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+implicit+differentiation+related+rates">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Differentiate equations where y and x mix; use dy/dt and dx/dt to relate changing quantities in time.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">MVT, L’Hôpital’s Rule, Optimization, Graphing</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=3Blue1Brown+mean+value+theorem">🎥 YouTube (3Blue1Brown)</a></div></div><div class="t-explain">MVT guarantees a tangent parallel to the secant; L’Hôpital resolves 0/0 and ∞/∞; optimization finds extrema via derivative tests.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Integrals, FTC, Substitution, Basic ODEs</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=3Blue1Brown+fundamental+theorem+of+calculus">🎥 YouTube (3Blue1Brown)</a></div></div><div class="t-explain">The integral accumulates area/quantity; the FTC links differentiation and integration; u‑sub reverses the chain rule; simple ODEs via separation.</div></li>
+        </ul>
+      </div>
+
+      <div class="group"><h3>Calculus II (Techniques & Series)</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Integration by Parts, Trig Substitution, Partial Fractions, Improper Integrals</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Leonard+integration+techniques">🎥 YouTube (Professor Leonard)</a></div></div><div class="t-explain">Toolbox to integrate tough functions: product splitting, trig identities, decomposition, and convergence of infinite bounds.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Applications: Arc Length, Surface Area, Work, Center of Mass, Volumes (Washers/Shells)</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+shell+method+arc+length">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Integrals compute geometric and physical quantities by summing infinitesimal contributions.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Sequences & Series, Convergence Tests, Power/Taylor Series</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=3Blue1Brown+Taylor+series">🎥 YouTube (3Blue1Brown)</a></div></div><div class="t-explain">Infinite sequences approach limits; series sum infinitely many terms; use tests (ratio, root, comparison) and expand functions into power series.</div></li>
+        </ul>
+      </div>
+
+      <div class="group"><h3>Calculus III (Multivariable & Vector)</h3>
+        <ul class="tlist">
+          <li class="topic"><div class="t-row"><div class="t-title">Vectors, Dot/Cross, Lines & Planes</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=3Blue1Brown+dot+product+cross+product">🎥 YouTube (3Blue1Brown)</a></div></div><div class="t-explain">Vectors encode magnitude and direction; dot gives projection/angle; cross gives perpendicular area/torque; equations describe lines and planes.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Parametric Curves & Motion; T, N, Curvature</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Leonard+curvature+tangent+normal">🎥 YouTube (Professor Leonard)</a></div></div><div class="t-explain">Vector-valued functions track position; derivatives yield velocity/acceleration; curvature measures how sharply a curve bends.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Multivariable Limits; Partials, Gradient, Tangent Plane, Directional Derivative, Chain Rule</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+partial+derivatives+gradient">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Functions of several variables change along many directions; partials and gradients quantify rates; linearization approximates locally.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Optimization & Lagrange Multipliers</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=3Blue1Brown+Lagrange+multipliers">🎥 YouTube (3Blue1Brown)</a></div></div><div class="t-explain">Find constrained extrema by aligning gradients of the function and constraint via multipliers.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Double/Triple Integrals; Polar/Cyl/Spherical; Jacobians</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Professor+Leonard+double+integrals+Jacobian">🎥 YouTube (Professor Leonard)</a></div></div><div class="t-explain">Integrate over regions and volumes; convert coordinates to exploit symmetry; Jacobians scale area/volume elements.</div></li>
+          <li class="topic"><div class="t-row"><div class="t-title">Vector Fields; Line/Surface Integrals; Green / Divergence / Stokes</div><div class="actions"><a class="btn" target="_blank" href="https://www.youtube.com/results?search_query=Khan+Academy+Green%27s+theorem+Stokes+theorem">🎥 YouTube (Khan Academy)</a></div></div><div class="t-explain">Fundamental theorems connect integrals of fields over curves/surfaces with derivatives (curl/divergence) over regions they bound.</div></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
